@@ -1,125 +1,277 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Profil akademik dan portofolio proyek mahasiswa Teknik Informatika Universitas Hasanuddin.">
-    <title>Profil Akademik &amp; Portofolio - Muhammad Akbar</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNHAS ACADEMIC — Student Portal</title>
+
+  <!-- Swiss Grotesque & Monospace Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Portal Styles -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-    <!-- Header Halaman: Berisi Brand Utama dan Navigasi -->
-    <header>
-        <div>
-            <strong>dewakoineonz6767gacorjpmaxwin</strong>
+  <header class="top-header">
+    <!-- Far Left: Geometric Emblem + UNHAS ACADEMIC -->
+    <a href="#top" class="brand-lockup" aria-label="UNHAS Academic Portal home">
+      <svg class="swiss-emblem" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="0.5" y="0.5" width="25" height="25" fill="#FFFFFF" stroke="#141414" />
+        <rect x="11.5" y="5" width="3" height="16" fill="#141414" />
+        <rect x="5" y="11.5" width="16" height="3" fill="#141414" />
+        <rect x="18" y="5" width="3" height="3" fill="#C85A17" />
+      </svg>
+      <div class="brand-text">
+        <span class="brand-logo">UNHAS</span>
+        <span class="brand-sub">ACADEMIC</span>
+      </div>
+    </a>
+
+    <!-- Far Right: Portal Links + Student Avatar Badge -->
+    <div class="header-right">
+      <nav class="top-nav" aria-label="Primary">
+        <a href="#academics" class="top-nav-link active" aria-current="true">Academics</a>
+        <a href="#schedule" class="top-nav-link">Schedule</a>
+        <a href="#library" class="top-nav-link">Library</a>
+      </nav>
+      <span class="avatar-badge" title="Ahmad Faizur Rahman">AF</span>
+    </div>
+  </header>
+
+
+  <div class="dashboard-shell">
+    <!-- Left Sidebar: Student Workspace (272px on Tablet & Desktop) -->
+    <aside class="sidebar" aria-label="Student details">
+      <nav aria-label="Student workspace">
+        <ul class="sidebar-nav">
+          <li><a href="#dashboard" class="sidebar-link">Dashboard</a></li>
+          <li><a href="#courses" class="sidebar-link active" aria-current="page">My Courses</a></li>
+          <li><a href="#study-plan" class="sidebar-link">Study Plan</a></li>
+          <li><a href="#grades" class="sidebar-link">Grades</a></li>
+          <li><a href="#transcript" class="sidebar-link">Transcript</a></li>
+        </ul>
+      </nav>
+
+      <section class="term-overview" aria-labelledby="term-heading">
+        <div class="section-head">
+          <h2 class="sidebar-label" id="term-heading">Term Overview</h2>
+          <span class="section-count">Sem 5</span>
         </div>
-        <nav>
-            <ul>
-                <li><a href="#tentang">Tentang Saya</a></li>
-                <li><a href="#akademik">Akademik</a></li>
-                <li><a href="#pengalaman">Pengalaman Kerja</a></li>
-                <li><a href="#proyek">Portofolio Proyek</a></li>
-                <li><a href="#sertifikasi">Sertifikasi</a></li>
-                <li><a href="#kontak">Hubungi Saya</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <!-- Konten Utama Halaman -->
-    <main>
-        
-        <!-- Section Tentang Saya -->
-        <section id="tentang">
-            <h1>Profil Akademik &amp; Portofolio Profesional</h1>
-            <article>
-                <h2>Tentang Saya</h2>
-                <p>Saya adalah mahasiswa aktif program studi <em>Teknik Informatika</em> yang berfokus pada pengembangan model AI agar dapat menggantikan programmer dan fokus scroll fesnuk. Memiliki ketertarikan tinggi pada <em>Teori penerapan human intelligence pada pengembangan model AI</em> 
-            </article>
-        </section>
+        <div class="term-card">
+          <span class="term-chip">Current Semester</span>
 
-        <!-- Section Informasi Akademik -->
-        <section id="akademik">
-            <h2>Riwayat Akademik</h2>
-            <article>
-                <h3>Universitas Hasanuddin</h3>
-                <p><strong>Program Studi:</strong> S1 Teknik Informatika</p>
-                <p><strong>Tahun Masuk:</strong> 2024 - Sekarang</p>
-                <p>Berfokus pada pemahaman algoritma, struktur data, arsitektur komputer, serta integrasi AI pada perangkat lunak</p>
-            </article>
-        </section>
+          <div class="term-metrics">
+            <div class="term-metric">
+              <span class="term-metric-value term-metric-value--accent">3.72</span>
+              <span class="term-metric-label">GPA / 4.00</span>
+            </div>
+            <div class="term-metric">
+              <span class="term-metric-value">13</span>
+              <span class="term-metric-label">SKS / 21</span>
+            </div>
+          </div>
 
-        <!-- Section Pengalaman Kerja -->
-        <section id="pengalaman">
-            <h2>Pengalaman Kerja</h2>
+          <div class="term-progress">
+            <div class="progress-meta">
+              <span class="progress-label">Coursework</span>
+              <span class="progress-pct">72%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Term coursework completed" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill progress-fill--72"></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-            <article>
-                <h3>Magang Android Developer &mdash; CV. Choice Indonesia</h3>
-                <p><time datetime="2025-04">April 2025</time> &ndash; <time datetime="2025-05">Mei 2025</time></p>
-                <p>Berkontribusi pada pengembangan aplikasi Android menggunakan Kotlin dan Jetpack Compose, menerapkan arsitektur MVVM, serta melakukan testing dan perbaikan bug pada modul aplikasi.</p>
-            </article>
+      <section class="deadlines-section" aria-labelledby="deadlines-heading">
+        <div class="section-head">
+          <h2 class="sidebar-label" id="deadlines-heading">Upcoming Deadlines</h2>
+          <span class="section-count">3 Due</span>
+        </div>
 
-        </section>
+        <ul class="deadline-list">
+          <li class="deadline-item is-urgent">
+            <time class="deadline-date" datetime="2026-11-19">
+              <span class="deadline-day">19</span>
+              <span class="deadline-month">Nov</span>
+            </time>
+            <div class="deadline-body">
+              <p class="deadline-title">Assignment 01</p>
+              <div class="deadline-meta">
+                <span class="deadline-code">CS-301</span>
+                <span class="deadline-due">3 days left</span>
+              </div>
+            </div>
+          </li>
 
-        <!-- Section Portofolio Proyek -->
-        <section id="proyek">
-            <h2>Proyek Mandiri Terbaru</h2>
-            
-            <article>
-                <h3>SCARE-CC26 — AI Engineer (Klasifikasi Citra)</h3>
-                <p>Mengembangkan model klasifikasi citra biner menggunakan transfer learning dengan backbone EfficientFormer-L1 (pre-trained ImageNet), dilengkapi augmentasi data, regularisasi L2, dan dropout untuk mitigasi overfitting. Mencapai akurasi pengujian <strong>87,36%</strong>, dengan model diekspor ke format TFLite/Keras dan disajikan melalui aplikasi FastAPI.</p>
-                <p><a href="https://github.com/Kyyneko/SCARE-CC26/tree/main/ai-engineer" target="_blank" rel="noopener noreferrer">Lihat Kode Sumber</a></p>
-            </article>
+          <li class="deadline-item">
+            <time class="deadline-date" datetime="2026-11-22">
+              <span class="deadline-day">22</span>
+              <span class="deadline-month">Nov</span>
+            </time>
+            <div class="deadline-body">
+              <p class="deadline-title">Lab Report 02</p>
+              <div class="deadline-meta">
+                <span class="deadline-code">CS-305</span>
+                <span class="deadline-due">6 days left</span>
+              </div>
+            </div>
+          </li>
 
-            <article>
-                <h3>PaperBites</h3>
-                <p>Aplikasi Android modern untuk membaca makalah ilmiah dalam format singkat yang dapat di-scroll (bite-sized). Dibangun dengan Kotlin dan Jetpack Compose menggunakan arsitektur MVVM, Room Database, Retrofit dengan OpenAlex API, serta Paging 3 untuk pemuatan daftar yang efisien.</p>
-                <p><a href="https://github.com/Faizur00/PaperBites" target="_blank" rel="noopener noreferrer">Lihat Kode Sumber</a></p>
-            </article>
+          <li class="deadline-item">
+            <time class="deadline-date" datetime="2026-11-26">
+              <span class="deadline-day">26</span>
+              <span class="deadline-month">Nov</span>
+            </time>
+            <div class="deadline-body">
+              <p class="deadline-title">Midterm Exam</p>
+              <div class="deadline-meta">
+                <span class="deadline-code">CS-321</span>
+                <span class="deadline-due">10 days left</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </aside>
 
-        </section>
+    <!-- Main Workspace (Flexible 1fr) -->
+    <main class="workspace" id="courses">
+      <header class="workspace-header">
+        <div>
+          <h1 class="page-title">My Courses</h1>
+          <p class="page-subtitle">Academic Portal · Current Semester</p>
+        </div>
+        <p class="workspace-meta">Updated recently</p>
+      </header>
 
-        <!-- Section Sertifikasi & Pelatihan -->
-        <section id="sertifikasi">
-            <h2>Sertifikasi &amp; Pelatihan</h2>
-            <table>
-                <tbody>
-                    <tr>
-                        <td>DBS Coding Camp AI Engineer Path</td>
-                        <td>DBS Foundation &times; Dicoding</td>
-                        <td><time datetime="2026">2026</time></td>
-                    </tr>
-                    <tr>
-                        <td>Belajar Machine Learning untuk Pemula</td>
-                        <td>Dicoding</td>
-                        <td><time datetime="2025">2025</time></td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
 
-        <!-- Aside: Informasi Tambahan/Sidebar -->
-        <aside>
-            <h2>Keahlian Teknis</h2>
-            <ul>
-                <li>Machine Learning &amp; Deep Learning (TensorFlow / Keras)</li>
-                <li>Evaluasi Model &amp; Deployment (TFLite, Keras, FastAPI)</li>
-                <li>Pengembangan Android (Kotlin &amp; Jetpack Compose)</li>
-                <li>Android Jetpack (Room Database, Retrofit, Paging 3)</li>
-                <li>Kotlin Coroutines &amp; Flow</li>
-                <li>Version Control (Git &amp; GitHub)</li>
-                <li>Arsitektur MVVM &amp; Repository Pattern</li>
-            </ul>
-        </aside>
+      <section class="course-grid" aria-label="Enrolled Courses">
+        <!-- Card 1: Data Structures -->
+        <article class="course-card">
+          <div>
+            <div class="card-header">
+              <span class="card-institution">CS-301</span>
+              <span class="card-credits">4 SKS</span>
+            </div>
+            <h2 class="card-title">Data Structures &amp; Algorithms</h2>
+            <p class="card-unit">Course Instructor</p>
+            <p class="card-schedule">Weekly Session</p>
+          </div>
+
+          <div class="card-footer">
+            <div class="progress-block">
+              <div class="progress-meta">
+                <span class="progress-topic">Module 01</span>
+                <span class="progress-pct">82%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-label="CS-301 coursework completed" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill progress-fill--82"></div>
+              </div>
+            </div>
+
+            <a href="#course-cs301" class="resume-link">
+              <span>Open Course</span>
+              <span class="resume-arrow" aria-hidden="true">-&gt;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Web Engineering -->
+        <article class="course-card">
+          <div>
+            <div class="card-header">
+              <span class="card-institution">CS-312</span>
+              <span class="card-credits">3 SKS</span>
+            </div>
+            <h2 class="card-title">Web Engineering</h2>
+            <p class="card-unit">Course Instructor</p>
+            <p class="card-schedule">Weekly Lab Session</p>
+          </div>
+
+          <div class="card-footer">
+            <div class="progress-block">
+              <div class="progress-meta">
+                <span class="progress-topic">Module 02</span>
+                <span class="progress-pct">65%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-label="CS-312 coursework completed" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill progress-fill--65"></div>
+              </div>
+            </div>
+
+            <a href="#course-cs312" class="resume-link">
+              <span>Open Course</span>
+              <span class="resume-arrow" aria-hidden="true">-&gt;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Database Systems -->
+        <article class="course-card">
+          <div>
+            <div class="card-header">
+              <span class="card-institution">CS-305</span>
+              <span class="card-credits">3 SKS</span>
+            </div>
+            <h2 class="card-title">Database Systems</h2>
+            <p class="card-unit">Course Instructor</p>
+            <p class="card-schedule">Weekly Session</p>
+          </div>
+
+          <div class="card-footer">
+            <div class="progress-block">
+              <div class="progress-meta">
+                <span class="progress-topic">Module 03</span>
+                <span class="progress-pct">91%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-label="CS-305 coursework completed" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill progress-fill--91"></div>
+              </div>
+            </div>
+
+            <a href="#course-cs305" class="resume-link">
+              <span>Open Course</span>
+              <span class="resume-arrow" aria-hidden="true">-&gt;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4: Computer Networks -->
+        <article class="course-card">
+          <div>
+            <div class="card-header">
+              <span class="card-institution">CS-321</span>
+              <span class="card-credits">3 SKS</span>
+            </div>
+            <h2 class="card-title">Computer Networks</h2>
+            <p class="card-unit">Course Instructor</p>
+            <p class="card-schedule">Weekly Lab Session</p>
+          </div>
+
+          <div class="card-footer">
+            <div class="progress-block">
+              <div class="progress-meta">
+                <span class="progress-topic">Module 04</span>
+                <span class="progress-pct">48%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-label="CS-321 coursework completed" aria-valuenow="48" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill progress-fill--48"></div>
+              </div>
+            </div>
+
+            <a href="#course-cs321" class="resume-link">
+              <span>Open Course</span>
+              <span class="resume-arrow" aria-hidden="true">-&gt;</span>
+            </a>
+          </div>
+        </article>
+      </section>
     </main>
-
-    <!-- Footer Halaman: Informasi Kontak & Hak Cipta -->
-    <footer>
-        <section id="kontak">
-            <h2>Kontak Akademik</h2>
-            <p>Email: <a href="mailto:faizurrahman0104@gmail.com">faizurrahman0104@gmail.com</a></p>
-        </section>
-        <p>&copy; 2026 Ahmad Faizur Rahman. All Rights Reserved. Dibuat untuk memenuhi tugas Pemrograman Web.</p>
-    </footer>
-
+  </div>
 </body>
 </html>
